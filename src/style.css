@@ -4,3 +4,7 @@
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}@media print{header,aside,button,.validation,.rubric-pagination{display:none!important}.layout{display:block;padding:0}section,.hero{color:#142b45;background:white;border:0;padding:15px}.hero .rubric-contract{background:white}.hero dt,.hero a{color:#142b45}.question{break-inside:avoid}a{color:#142b45}footer{font-size:10pt}}
 
 .poster{display:block;width:min(100%,380px);height:auto;border-radius:8px;margin:20px auto}
+
+.support-navigation{display:flex;flex-wrap:wrap;gap:12px 24px;max-width:1400px;margin:auto;padding:14px 30px;border-bottom:1px solid #ddd6c6;background:#fff;font-size:.88rem}.support-navigation a{color:var(--navy);font-weight:700}.overview-grid{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:30px;align-items:center;margin-top:35px;padding-top:25px;border-top:1px solid #61758a}.overview-title{font-size:2rem;margin:0 0 18px}.overview-poster{display:block;width:100%;height:auto;border:1px solid #61758a;border-radius:8px}.support-mode{font-size:.85rem;color:#e1e9f2}
+@media(max-width:800px){.overview-grid{grid-template-columns:1fr}.overview-poster-link{max-width:240px;margin:auto}.support-navigation{padding:15px;font-size:.8rem;gap:12px 18px}}
+@media print{.support-navigation,.overview-poster-link{display:none}.overview-grid{display:block}.support-mode{color:var(--navy)}}

@@ -140,3 +140,9 @@ Les documents téléchargeables du site sont produits au build depuis le README 
 Sources locales consultées : src/data/atelier-s26.js, src/data/rubriques.js et public/portfolio-s26/documents/03-conducteur-seance.md dans l’atelier parent. La copie de rubriques.js conserve la norme S26. Les dix questions sont regroupées par rubrique pour suivre les onze étapes ; leur numéro reste stable.
 
 Les liens pointent vers les présentations publiques existantes et nécessitent Internet. Le suivi ne stocke que les numéros cochés, dans localStorage ; aucun envoi serveur. Son export est une autoévaluation, pas une attestation de compétences. Aucun texte confidentiel n’est collecté. Les dates historiques des sources sont préservées. Polices locales sous licences OFL incluses.
+
+## Naviguer entre les trois supports
+
+La barre de navigation et l’accueil donnent accès à la présentation S26, à la démonstration réelle et à l’affiche des dix questions. Les liens publics sont proposés par défaut. Le bouton **Utiliser les versions locales** active `?supports=locaux` : présentation sur 4260 et démonstration sur 4262, à lancer au préalable avec leurs lanceurs Windows. Le carnet démarre sur 4263 avec son propre lanceur.
+
+Les présentations principale et autonome proposent en retour un accès au carnet depuis leurs ressources et leur navigation. Les sources sont modifiées puis recompilées ; les dossiers `dist/` ne sont pas édités manuellement.
