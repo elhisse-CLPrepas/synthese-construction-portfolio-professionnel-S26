@@ -115,17 +115,17 @@ La recette utilise le serveur preview sur 4264. Si Chromium manque : `npx playwr
 
 ## Versionnement et publication GitHub Pages
 
-Dépôt autonome : [elhisse-CLPrepas/synth-se-construction-portfolio-professionnel-S26](https://github.com/elhisse-CLPrepas/synth-se-construction-portfolio-professionnel-S26), branche `main`. Le dépôt local utilise SHA-1, format annoncé par ce distant. Il est indépendant de l’atelier parent ; aucun fichier extérieur n’est inclus dans ses commits.
+Dépôt autonome : [elhisse-CLPrepas/synthese-construction-portfolio-professionnel-S26](https://github.com/elhisse-CLPrepas/synthese-construction-portfolio-professionnel-S26), branche `main`. Le dépôt local utilise SHA-1, format annoncé par ce distant. Il est indépendant de l’atelier parent ; aucun fichier extérieur n’est inclus dans ses commits.
 
 Le workflow `.github/workflows/pages.yml` se déclenche sur un push vers `main` ou manuellement. Avec Node 24, il exécute `npm ci`, `npm run check` et la recette Chromium bureau/mobile/Projection avant de déployer `dist`. La base Vite est calculée à partir du nom réel du dépôt. La source GitHub Pages doit être **GitHub Actions**.
 
-Adresse Pages attendue : https://elhisse-clprepas.github.io/synth-se-construction-portfolio-professionnel-S26/ . L’exécution du workflow et l’accès effectif à cette adresse constituent les contrôles de publication.
+Adresse Pages attendue : https://elhisse-clprepas.github.io/synthese-construction-portfolio-professionnel-S26/ . L’exécution du workflow et l’accès effectif à cette adresse constituent les contrôles de publication.
 
 Pour reproduire les vérifications sous le préfixe public depuis PowerShell :
 
 ```powershell
 npm ci
-$env:VITE_BASE_PATH = '/synth-se-construction-portfolio-professionnel-S26/'
+$env:VITE_BASE_PATH = '/synthese-construction-portfolio-professionnel-S26/'
 npm run check
 npm run recette:ci
 Remove-Item Env:VITE_BASE_PATH
