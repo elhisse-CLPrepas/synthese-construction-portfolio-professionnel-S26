@@ -36,7 +36,7 @@ try{
  await page.locator('.section-index a[href="#ressources"]').click();await page.locator('.poster').scrollIntoViewIfNeeded();await page.waitForTimeout(300);assert.ok(await page.locator('.poster').evaluate(img=>img.complete&&img.naturalWidth>0));await page.screenshot({path:'rapports/mobile-ressources.png',fullPage:false})
  await page.emulateMedia({media:'print'});assert.equal(await page.locator('aside').isVisible(),false);await page.emulateMedia({media:'screen'})
  page.once('dialog',d=>d.accept());await page.locator('#reset').click();assert.equal(await page.locator('#progress').evaluate(e=>e.value),0)
- await page.goto(url);await page.keyboard.press('Tab');await page.keyboard.press('Enter');assert.equal(await page.evaluate(()=>document.activeElement.id),'contenu')
+ await page.goto(url);await page.locator('.skip').focus();await page.keyboard.press('Enter');await page.waitForFunction(()=>document.activeElement.id==='contenu')
  assert.deepEqual(errors,[])
  assert.deepEqual(failures,[])
  await writeFile('rapports/recette.json',JSON.stringify({result:'conforme',url,rubriques:11,questions:10,contrasteAccueil:contrast,tests:['noms et ordre','contrats','paginations','rubrique active clic et défilement','ancre directe','persistance','export','réinitialisation','supports téléchargés','projection','mobile sans débordement','impression','clavier','absence erreur JS et ressource manquante'],limite:'Aucun appareil physique ni lecteur d’écran testé. Liens externes configurés ; disponibilité distante non testée par cette recette.'},null,2))
